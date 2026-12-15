@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_background" android:clipToOutline="true">
+    <!-- clickable: widget sıfırlandığı anda dokunuş alttaki "uygulamayı aç"a düşmesin. -->
+    <ImageView android:id="@+id/sea" android:clickable="true"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="fitXY" android:src="@drawable/widget_preview" android:contentDescription="NegLife" />
+    <LinearLayout android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="horizontal"
+        android:baselineAligned="false"
+        android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingBottom="10dp">
+        <TextView android:id="@+id/cup0" android:clickable="true"
+            android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+            android:layout_marginStart="4dp" android:layout_marginEnd="4dp"
+            android:background="@drawable/widget_button" android:gravity="center"
+            android:maxLines="1" android:text="200 ml" android:textColor="#0B2E42"
+            android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:id="@+id/cup1" android:clickable="true"
+            android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+            android:layout_marginStart="4dp" android:layout_marginEnd="4dp"
+            android:background="@drawable/widget_button" android:gravity="center"
+            android:maxLines="1" android:text="330 ml" android:textColor="#0B2E42"
+            android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:id="@+id/cup2" android:clickable="true"
+            android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+            android:layout_marginStart="4dp" android:layout_marginEnd="4dp"
+            android:background="@drawable/widget_button" android:gravity="center"
+            android:maxLines="1" android:text="500 ml" android:textColor="#0B2E42"
+            android:textSize="15sp" android:textStyle="bold" />
+    </LinearLayout>
+</FrameLayout>
