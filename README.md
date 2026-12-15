@@ -6,6 +6,7 @@ An Android app for tracking your daily water goal, with a sea that rises and com
 
 ![Version](https://img.shields.io/badge/version-1.3.1-0A4F78)
 ![Platform](https://img.shields.io/badge/platform-Android%207.0%2B-2E9E6B)
+![License](https://img.shields.io/badge/license-MIT-F2A541)
 ![Flutter](https://img.shields.io/badge/Flutter-3.38-02569B?logo=flutter&logoColor=white)
 
 <img src="assets/icon/icon.png" alt="NegLife app icon" width="140">
@@ -223,4 +224,4 @@ Android's own backup feature has not been turned off. If Google backup is on for
 
 The Baloo 2 and Nunito fonts are licensed under the SIL Open Font License 1.1. The license texts are in [OFL-Baloo2.txt](assets/fonts/OFL-Baloo2.txt) and [OFL-Nunito.txt](assets/fonts/OFL-Nunito.txt).
 
-No license has been chosen for the project code yet.
+The project code is released under the [MIT License](LICENSE).

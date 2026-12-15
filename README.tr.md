@@ -6,6 +6,7 @@ Su içtikçe yükselen ve canlanan bir denizle, günlük su hedefini takip eden 
 
 ![Sürüm](https://img.shields.io/badge/sürüm-1.3.1-0A4F78)
 ![Platform](https://img.shields.io/badge/platform-Android%207.0%2B-2E9E6B)
+![Lisans](https://img.shields.io/badge/lisans-MIT-F2A541)
 ![Flutter](https://img.shields.io/badge/Flutter-3.38-02569B?logo=flutter&logoColor=white)
 
 <img src="assets/icon/icon.png" alt="NegLife uygulama simgesi" width="140">
@@ -221,4 +222,4 @@ Android'in kendi yedekleme özelliği kapatılmadı. Telefonunda Google yedeklem
 
 Baloo 2 ve Nunito yazı tipleri SIL Open Font License 1.1 ile lisanslanmıştır. Metinleri [OFL-Baloo2.txt](assets/fonts/OFL-Baloo2.txt) ve [OFL-Nunito.txt](assets/fonts/OFL-Nunito.txt) dosyalarındadır.
 
-Proje kodu için henüz bir lisans belirlenmedi.
+Proje kodu [MIT Lisansı](LICENSE) ile yayımlanmıştır. Lisans metni İngilizcedir.
