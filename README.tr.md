@@ -15,6 +15,7 @@ Her bardakta ekrandaki su yükselir ve denize yeni canlılar gelir. Hedefe ulaş
 
 ## İçindekiler
 
+- [Ekran görüntüleri](#ekran-görüntüleri)
 - [Özellikler](#özellikler)
 - [Kurulum](#kurulum)
 - [Testler](#testler)
@@ -24,6 +25,18 @@ Her bardakta ekrandaki su yükselir ve denize yeni canlılar gelir. Hedefe ulaş
 - [Sorun giderme](#sorun-giderme)
 - [Bilinen sınırlar](#bilinen-sınırlar)
 - [Lisanslar](#lisanslar)
+
+## Ekran görüntüleri
+
+<p align="center">
+  <img src="docs/screenshots/bugun.png" alt="Bugün ekranı: 2.500 ml hedefin 2.050 ml'sinde balıklar, denizanaları ve kaplumbağa" width="240">
+  <img src="docs/screenshots/gecmis.png" alt="Geçmiş ekranı: 15 günlük seri ve son 7 günün grafiği" width="240">
+  <img src="docs/screenshots/akvaryum.png" alt="Akvaryum ekranı: 7 canlıdan 4'ü kazanılmış" width="240">
+</p>
+<p align="center">
+  <img src="docs/screenshots/widget.png" alt="Deniz ve üç bardak butonuyla ana ekran widget'ı" width="480">
+</p>
+<p align="center"><sub>Bugün, Geçmiş ve Akvaryum ekranları, altta ana ekran widget'ı. Görüntülerde örnek veri kullanıldı.</sub></p>
 
 ## Özellikler
 

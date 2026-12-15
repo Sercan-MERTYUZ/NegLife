@@ -17,6 +17,7 @@ Every glass raises the water on screen and brings new creatures into the sea. Re
 
 ## Contents
 
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Getting started](#getting-started)
 - [Tests](#tests)
@@ -26,6 +27,18 @@ Every glass raises the water on screen and brings new creatures into the sea. Re
 - [Troubleshooting](#troubleshooting)
 - [Known limitations](#known-limitations)
 - [Licenses](#licenses)
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/bugun.png" alt="Today screen: a sea with fish, jellyfish and a turtle at 2,050 of 2,500 ml" width="240">
+  <img src="docs/screenshots/gecmis.png" alt="History screen: a 15-day streak and a chart of the last 7 days" width="240">
+  <img src="docs/screenshots/akvaryum.png" alt="Aquarium screen: 4 of 7 creatures earned" width="240">
+</p>
+<p align="center">
+  <img src="docs/screenshots/widget.png" alt="Home screen widget with the sea and three glass buttons" width="480">
+</p>
+<p align="center"><sub>Today, History and Aquarium screens, and the home screen widget below. The screenshots use sample data.</sub></p>
 
 ## Features
 
